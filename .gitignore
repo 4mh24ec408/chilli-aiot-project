@@ -1,0 +1,9 @@
+pycache/
+*.pyc
+temp_uploads/
+dataset/
+reports/
+.DS_Store
+.env
+venv/
+.venv/
